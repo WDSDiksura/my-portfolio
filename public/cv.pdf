@@ -1,0 +1,91 @@
+%PDF-1.4
+1 0 obj
+<<
+  /Type /Catalog
+  /Pages 2 0 R
+>>
+endobj
+2 0 obj
+<<
+  /Type /Pages
+  /Kids [3 0 R]
+  /Count 1
+>>
+endobj
+3 0 obj
+<<
+  /Type /Page
+  /Parent 2 0 R
+  /Resources <<
+    /Font <<
+      /F1 4 0 R
+    >>
+  >>
+  /MediaBox [0 0 612 792]
+  /Contents 5 0 R
+>>
+endobj
+4 0 obj
+<<
+  /Type /Font
+  /Subtype /Type1
+  /BaseFont /Helvetica
+>>
+endobj
+5 0 obj
+<< /Length 620 >>
+stream
+BT
+/F1 22 Tf
+50 730 Td
+(ALEX MORGAN - CURRICULUM VITAE) Tj
+/F1 12 Tf
+0 -30 Td
+(Undergraduate Software Engineer & Full-Stack Developer) Tj
+0 -20 Td
+(Email: alex.morgan.dev@example.com | Colombo, Sri Lanka / Remote) Tj
+0 -20 Td
+(GitHub: https://github.com | LinkedIn: https://linkedin.com) Tj
+0 -35 Td
+(CAREER OBJECTIVE:) Tj
+0 -18 Td
+(Seeking a Software Engineering / Full-Stack internship applying SAD & React.) Tj
+0 -35 Td
+(EDUCATION:) Tj
+0 -18 Td
+(B.Sc. in ICT - Faculty of Technology, University of Sri Jayewardenepura) Tj
+0 -18 Td
+(Coursework: TICT2252 System Analysis & Design, Data Structures, DBMS, SQA) Tj
+0 -35 Td
+(TECHNICAL & SOFT SKILLS:) Tj
+0 -18 Td
+(React 19, JavaScript, TypeScript, Node.js, Express, PostgreSQL, MongoDB, UML) Tj
+0 -18 Td
+(Agile/Scrum, Problem Solving, Requirements Elicitation, Technical Writing) Tj
+0 -35 Td
+(PROJECTS:) Tj
+0 -18 Td
+(1. AI-Powered SaaS Analytics Suite - React, Node, WebSockets) Tj
+0 -18 Td
+(2. Next-Gen E-Commerce Platform - React, Stripe, Express, MongoDB) Tj
+0 -18 Td
+(3. Modern Collaborative Workspace - React, Socket.io, Express, MongoDB) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000217 00000 n 
+0000000289 00000 n 
+trailer
+<<
+  /Size 6
+  /Root 1 0 R
+>>
+startxref
+960
+%%EOF
