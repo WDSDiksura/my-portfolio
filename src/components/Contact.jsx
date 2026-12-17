@@ -110,19 +110,37 @@ const handleSubmit = async (e) => {
       //     message: formData.message
       //   })
       // });
-      const response = await fetch('/api/send-email', {
-       method: 'POST',
-       headers: {
-       'Content-Type': 'application/json',
-       Accept: 'application/json'
-      },
-       body: JSON.stringify({
-    name: formData.name,
-    email: formData.email,
-    subject: emailSubject,
-    message: formData.message
-  })
-});
+const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json'
+        },
+        body: JSON.stringify({
+          access_key: '46197960-c6ba-401c-9b2c-92cf25937ba1',
+          name: formData.name,
+          email: formData.email,
+          subject: emailSubject,
+          message: formData.message
+        })
+      });
+
+
+
+
+//       const response = await fetch('/api/send-email', {
+//        method: 'POST',
+//        headers: {
+//        'Content-Type': 'application/json',
+//        Accept: 'application/json'
+//       },
+//        body: JSON.stringify({
+//     name: formData.name,
+//     email: formData.email,
+//     subject: emailSubject,
+//     message: formData.message
+//   })
+// });
 
       const data = await response.json();
       if (!response.ok || !data.success) {
